@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="@@CSP@@">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Crect width=%2224%22 height=%2224%22 rx=%225%22/%3E%3Cpath d=%22M12 6v6l4 2%22 stroke=%22%23ede6da%22 stroke-width=%222%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
+<title>Wandtablet</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<div id="beispielband" hidden><span>Beispiel: nichts davon wird gespeichert.</span><button id="beispielEnde" class="band-knopf">Beispiel beenden</button></div>
+
+<main id="buehne">
+  <section class="links">
+    <div id="zeit" aria-live="off">--:--</div>
+    <div id="datum"></div>
+    <div id="tageszeile"></div>
+    <div id="gruss" hidden></div>
+    <nav class="knoepfe" id="knoepfe" aria-label="Bereiche"></nav>
+    <button id="zahnrad" class="zahnrad" aria-label="Einstellungen"></button>
+  </section>
+  <section class="rechts" id="kacheln" aria-label="Überblick"></section>
+</main>
+
+<div id="ebene" hidden role="dialog" aria-modal="true" aria-labelledby="ebeneTitel">
+  <header class="ebene-kopf">
+    <h1 id="ebeneTitel" tabindex="-1"></h1>
+    <button id="ebeneZu" class="zu">Fertig</button>
+  </header>
+  <div id="ebeneInhalt" class="ebene-inhalt"></div>
+</div>
+
+<div id="ernAuf" hidden role="alertdialog" aria-modal="true" aria-labelledby="ernTitel"><div class="ern-karte" id="ernKarte"></div></div>
+
+<div id="meldung" role="status" aria-live="polite" hidden></div>
+
+<script>@@JS@@</script>
+</body>
+</html>

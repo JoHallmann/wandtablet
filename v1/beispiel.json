@@ -1,0 +1,56 @@
+{
+  "format": "wandtablet",
+  "version": 1,
+  "relativ": true,
+  "hinweis": "Beispieldaten. Alle Tage sind relativ zu heute (tag 0 = heute, 1 = morgen). Namen und Nummern sind erfunden.",
+  "kacheln": {"wetter": true, "termine": true, "muell": true, "einkauf": true, "aufgaben": true, "erinnerungen": true, "nummern": true, "anlaesse": true},
+  "ort": {"name": "Musterstadt", "lat": 0, "lon": 0},
+  "nacht": {"an": true, "von": "23:00", "bis": "06:00"},
+  "zurueck": true,
+  "termine": [
+    {"tag": 0, "zeit": "16:30", "titel": "Zahnarzt Ben"},
+    {"tag": 1, "zeit": "19:00", "titel": "Elternabend"},
+    {"tag": 2, "zeit": "", "titel": "Paket abholen"},
+    {"tag": 5, "zeit": "10:00", "titel": "Flohmarkt im Hof"},
+    {"tag": 9, "zeit": "", "titel": "Heizung ablesen"}
+  ],
+  "arten": [
+    {"name": "Restmüll", "farbe": "grau"},
+    {"name": "Bio", "farbe": "braun"},
+    {"name": "Papier", "farbe": "blau"},
+    {"name": "Gelbe Tonne", "farbe": "gelb"}
+  ],
+  "muell": [
+    {"tag": 1, "art": "Restmüll"},
+    {"tag": 1, "art": "Bio"},
+    {"tag": 4, "art": "Papier"},
+    {"tag": 8, "art": "Gelbe Tonne"},
+    {"tag": 15, "art": "Restmüll"}
+  ],
+  "einkauf": [
+    {"text": "Haferflocken"},
+    {"text": "Äpfel"},
+    {"text": "Spülmittel"},
+    {"text": "Brot", "erledigt": true}
+  ],
+  "aufgaben": [
+    {"text": "Glühbirne im Flur tauschen"},
+    {"text": "Fahrrad aufpumpen"},
+    {"text": "Geschenk für Oma Rosi besorgen"}
+  ],
+  "erinnerungen": [
+    {"titel": "Blumen gießen", "zeit": "18:00", "art": "woche", "tage": "36"},
+    {"titel": "Müll rausstellen", "zeit": "20:00", "art": "einmal", "tag": 0},
+    {"titel": "Miete prüfen", "zeit": "09:00", "art": "monat", "monatstag": 3}
+  ],
+  "nummern": [
+    {"name": "Feuerwehr und Rettungsdienst", "nummer": "112"},
+    {"name": "Polizei", "nummer": "110"},
+    {"name": "Ärztlicher Bereitschaftsdienst", "nummer": "116 117"},
+    {"name": "Hausarztpraxis (erfunden)", "nummer": "0123 4567890"}
+  ],
+  "geburtstage": [
+    {"name": "Oma Rosi", "tag": 3, "jahr": 1949},
+    {"name": "Anna", "tag": 40}
+  ]
+}

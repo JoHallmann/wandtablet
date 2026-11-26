@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.log
+.*.tmp
+bilder/
+wandtablet-sicherung*.json
